@@ -22,7 +22,8 @@ des prestataires indépendants, qui fixent eux-mêmes leurs prix et conditions. 
 - Web : React (Vite + TypeScript). Mobile plus tard : React Native avec **Expo**.
   → Garder la logique, les types et l'accès aux données dans `src/core` (aucun import web) pour la partager.
   → Les pages publiques doivent être bien référencées (Google Ads + SEO « service + ville ») : prévoir un pré-rendu.
-- Base de données / authentification / stockage : **Supabase** (projet à créer, sans lien avec « AGEP Gestion »).
+- Base de données / authentification / stockage : **Supabase**, organisation « ya bonsomi », projet `YABONSOMI`
+  (ref `shpdggjmhgqfvxckzxnz`, région eu-west-1, offre gratuite). Ne jamais toucher au projet « AGEP Gestion ».
 - E-mails : **Resend** (envoi depuis un sous-domaine, ex. `send.yabonsomi.com`, pour ne pas toucher aux boîtes Hostinger).
 - Déploiement : **Netlify**.
 - Les droits d'accès sont appliqués dans la base (RLS Supabase), pas seulement dans l'interface.

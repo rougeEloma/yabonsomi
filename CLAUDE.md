@@ -54,9 +54,10 @@ des prestataires indépendants, qui fixent eux-mêmes leurs prix et conditions. 
 
 ## Modèle économique
 
-- **Gratuit pour tous pendant les 8 premiers mois de l'application web.**
+- **Gratuit pour tous pendant les 8 premiers mois de l'application web.** La date de départ sera fixée plus tard
+  par le créateur : la garder configurable et afficher aux prestataires « Gratuit jusqu'au … ».
 - Ensuite : **abonnement mensuel pour les prestataires**, trois formules : **2,99 $**, **5,99 $**, **9,99 $** par mois
-  (contenu de chaque formule à définir). Les clients restent gratuits.
+  (contenu de chaque formule pas encore défini : ne pas l'inventer). Les clients restent gratuits.
 - Paiement en ligne (abonnements, transactions) : **phase ultérieure** ; Stripe n'est probablement pas disponible
   pour un compte en RDC, prévoir le mobile money (M-Pesa, Orange Money, Airtel Money) via un agrégateur.
 
